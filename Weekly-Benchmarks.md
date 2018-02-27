@@ -2,7 +2,7 @@
 |---------------|--------------------------------|--------------------------|-------------------------------------|
 |February 27    |Presentation-Implementation Plan| Presentation-Introduction|Presentation-Intro/Weekly Benchmarks |            
 |March 6        |SPRING BREAK                    |SPRING BREAK              |SPRING BREAK                         |
-|March 13       |create python wrapper to merge .bed,.bim,.baf file|figure out EIGENSTRAT|                 |
+|March 13       |create python wrapper to merge .bed,.bim,.baf file| figure out how to use EIGENSTRAT(input/output)| |
 |March 20 (22nd repo check)|                                |                 |                 |
 |March 27 (29th 5min presentation)|                                |                 |                 |
 |April 3 (5th repo check)|                                |                 |                 |
