@@ -1,10 +1,10 @@
 FOCUS:
 
-Nick: Wrapper - integration
+_Nick:_ Wrapper - integration
 
-Kavina: EIGENSTRAT, plotting
+_Kavina_: EIGENSTRAT, plotting
 
-Andrea: Parsing out 'bad' data
+_Andrea_: Parsing out 'bad' data
 
 
 |Week           |Nick                            |Kavina                    |Andrea                               |
