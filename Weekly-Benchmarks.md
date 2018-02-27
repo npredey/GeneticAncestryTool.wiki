@@ -1,2 +1,2 @@
-Week          Nick            Kavina            Andrea
-1
+|Week     |Nick      |Kavina     |Andrea    |
+|---------|----------|-----------|----------|
