@@ -1,7 +1,7 @@
 |Week           |Nick             |Kavina           |Andrea           |
 |---------------|-----------------|-----------------|-----------------|
 |February 27    |                 |                 |                 |             
-|March 6        |                 |                 |                 |
+|March 6        |SPRING BREAK     |SPRING BREAK     |SPRING BREAK     |
 |March 13       |                 |                 |                 |
 |March 20       |                 |                 |                 |
 |April 27       |                 |                 |                 |
