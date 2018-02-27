@@ -1,5 +1,5 @@
 Welcome to the Genetic Ancestry Tool wiki!
 
-GAT pipeline:
-Input: .bed, .bim, .fam 
-Output: PCA plot 
+GAT pipeline:  /newline
+Input: .bed, .bim, .fam /newline
+Output: PCA plot /newline
