@@ -1,1 +1,2 @@
-Welcome to the GeneticAncestryTool wiki!
+Welcome to the Genetic Ancestry Tool wiki!
+
