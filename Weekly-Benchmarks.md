@@ -1,7 +1,10 @@
 FOCUS:
 Nick: Wrapper - integration
+
 Kavina: EIGENSTRAT, plotting
+
 Andrea: Parsing out 'bad' data
+
 
 |Week           |Nick                            |Kavina                    |Andrea                               |
 |---------------|--------------------------------|--------------------------|-------------------------------------|
