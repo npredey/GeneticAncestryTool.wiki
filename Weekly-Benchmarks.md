@@ -2,7 +2,7 @@ FOCUS:
 
 _Nick:_ Wrapper - integration
 
-_Kavina_: EIGENSTRAT, plotting
+_Kavina_: EIGENSTRAT, plotting, final application note rough draft and final paper
 
 _Andrea_: Parsing out 'bad' data
 
