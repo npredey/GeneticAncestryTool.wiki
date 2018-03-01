@@ -13,7 +13,7 @@ _Andrea_: Parsing out 'bad' data
 |March 6        |SPRING BREAK                    |SPRING BREAK              |SPRING BREAK                         |
 |March 13       |test files (merge .bed,.bim,.baf file)| figure out how to use EIGENSTRAT(input/output)|figure out how to create parser for bad data (input/output)|
 |March 20 (22nd repo check) | set up wrapper structure|continue work on EIGENSTRAT (command line)|begin writing parser (Python)|
-|March 27 (29th 5min presentation)|begin integration| finish up EIGNSTRAT|finish up parser |
-|April 3 (5th repo check)|                                |                 |                 |
-|April 10 (12th 5min presentation)|                                |                 |                 |
+|March 27 (29th 5min presentation)|begin integration| finish up EIGENSTRAT|finish up parser |
+|April 3 (5th repo check)|integrate EIGENSTRAT and parser|test EIGENSTRAT| test parser|
+|April 10 (10th rough draft due;12th 5min presentation)|                  |            |    |
 |April 17 (19th repo check)|                                |                 |                 |
