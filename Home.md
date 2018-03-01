@@ -7,3 +7,8 @@ Welcome to the Genetic Ancestry Tool wiki!
 **Input**: PLINK .bed/.bim/.fam files from 1000 Genomes Project and cohort of interest 
 
 **Output**: genotype principal components, plots, “bad” examples and how to fix them
+
+**Software Tools**:
+PLINK
+EIGENSTRAT
+Python
